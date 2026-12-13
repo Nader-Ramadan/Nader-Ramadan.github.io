@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nader Ramadan — Front-end developer</title>
+<meta name="description" content="Front-end developer working in HTML, CSS and JavaScript. Frontend Mentor builds finished to the design, with live demos.">
+<meta name="theme-color" content="#05060b">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  Built by hand: plain HTML, CSS and JavaScript. No framework, no build step.
+  Fonts: Space Grotesk and Inter, both under the SIL Open Font License.
+-->
+
+<a class="skip" href="#work">Skip to the work</a>
+
+<div class="backdrop" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <span class="grid"></span>
+  <span class="grain"></span>
+</div>
+<div class="spotlight" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Home">
+    <span class="monogram" aria-hidden="true">NR</span>
+    <span class="brand-text">Nader Ramadan</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="pill" href="https://github.com/Nader-Ramadan" target="_blank" rel="noreferrer noopener">
+    <span class="dot" aria-hidden="true"></span> GitHub
+  </a>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Front-end developer · Egypt</p>
+      <h1 id="hero-title">Clean interfaces,<br>built <em>line by line</em>.</h1>
+      <p class="lede">
+        Five years of HTML and CSS, the fundamentals of JavaScript, and a shelf of
+        Frontend Mentor builds finished until they match the design. I'm looking for
+        my first junior front-end role or freelance work.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="https://github.com/Nader-Ramadan" target="_blank" rel="noreferrer noopener">GitHub</a>
+      </div>
+      <dl class="stats">
+        <div><dt>5 years</dt><dd>writing HTML &amp; CSS</dd></div>
+        <div><dt>10+</dt><dd>Frontend Mentor builds</dd></div>
+        <div><dt>6</dt><dd>live demos on Pages</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="code-card">
+        <div class="code-bar">
+          <span class="tl"></span><span class="tl"></span><span class="tl"></span>
+          <span class="code-file">glow.css</span>
+        </div>
+<pre><code><span class="ln">1</span><span class="k">:root</span> {
+<span class="ln">2</span>  <span class="p">--ink</span>: <span class="v">#05060b</span>;
+<span class="ln">3</span>  <span class="p">--glow</span>: <span class="v">#7c5cff</span>;
+<span class="ln">4</span>}
+<span class="ln">5</span>
+<span class="ln">6</span><span class="k">.work</span> {
+<span class="ln">7</span>  <span class="p">box-shadow</span>:
+<span class="ln">8</span>    <span class="v">0 0 80px</span> <span class="f">var</span>(<span class="p">--glow</span>);
+<span class="ln">9</span>}</code></pre>
+      </div>
+      <div class="float-card">
+        <span class="monogram big">NR</span>
+        <div>
+          <strong>Available for work</strong>
+          <small>Junior front-end · freelance</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work" class="section" aria-labelledby="work-title">
+    <header class="section-head reveal">
+      <p class="kicker">01 — Selected work</p>
+      <h2 id="work-title">Three builds, taken apart.</h2>
+      <p class="section-note">Each one started as a Frontend Mentor challenge. The code is mine; the designs came with the brief.</p>
+    </header>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="index">01</span>
+          <span class="tag-row"><span class="tag">JavaScript</span><span class="tag">JSON</span><span class="tag">DOM</span></span>
+        </div>
+        <h3>Browser extensions manager</h3>
+        <p>
+          Cards are built from a <code>data.json</code> file rather than written into the HTML, then
+          filtered by state, toggled, and removed from the list, with a light and dark theme on top.
+        </p>
+        <p class="card-note">What it taught me: rendering from data, then keeping the DOM and the data in step.</p>
+        <div class="links">
+          <a href="https://github.com/Nader-Ramadan/browser-extensions-manager-ui-main" target="_blank" rel="noreferrer noopener">Code <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="index">02</span>
+          <span class="tag-row"><span class="tag">State</span><span class="tag">Events</span><span class="tag">A11y</span></span>
+        </div>
+        <h3>Notifications page</h3>
+        <p>
+          An unread counter that stays honest. Clicking a notification marks it read and the number drops;
+          "mark all as read" clears the rest. The count is worked out from the page, so it can't drift.
+        </p>
+        <p class="card-note">What it taught me: small pieces of state, and feedback that arrives the instant you act.</p>
+        <div class="links">
+          <a href="https://nader-ramadan.github.io/notifications-page-main/" target="_blank" rel="noreferrer noopener">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Nader-Ramadan/notifications-page-main" target="_blank" rel="noreferrer noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="index">03</span>
+          <span class="tag-row"><span class="tag">Forms</span><span class="tag">Validation</span><span class="tag">Dates</span></span>
+        </div>
+        <h3>Age calculator</h3>
+        <p>
+          Takes a birth date, checks every field (required, a real day, a real month, not in the future),
+          then works out the exact years, months and days between then and now.
+        </p>
+        <p class="card-note">What it taught me: error states are half the form, and dates are never as simple as they look.</p>
+        <div class="links">
+          <a href="https://nader-ramadan.github.io/age-calculator-app-main/" target="_blank" rel="noreferrer noopener">Live demo <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Nader-Ramadan/age-calculator-app-main" target="_blank" rel="noreferrer noopener">Code</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="more reveal">
+      <h3 class="more-title">More builds, all live</h3>
+      <ul class="more-list">
+        <li><a href="https://nader-ramadan.github.io/fylo-data-storage-component/" target="_blank" rel="noreferrer noopener"><span>Fylo data storage</span><small>CSS-only gauge, no images for the bar</small></a></li>
+        <li><a href="https://nader-ramadan.github.io/interactive-rating-component-main/" target="_blank" rel="noreferrer noopener"><span>Interactive rating</span><small>Two states, one card, keyboard friendly</small></a></li>
+        <li><a href="https://nader-ramadan.github.io/news-homepage-main/" target="_blank" rel="noreferrer noopener"><span>News homepage</span><small>CSS Grid layout with a mobile menu</small></a></li>
+        <li><a href="https://nader-ramadan.github.io/faq-accordion-main/" target="_blank" rel="noreferrer noopener"><span>FAQ accordion</span><small>Open and close, one panel at a time</small></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <header class="section-head reveal">
+      <p class="kicker">02 — About</p>
+      <h2 id="about-title">Five years in, and still here for the details.</h2>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I started with HTML and CSS five years ago. They're still the part of the job I trust most, and
+          the part I think shows in a finished page: spacing that breathes, a layout that holds at every
+          width, type that reads.
+        </p>
+        <p>
+          Since then I've worked through the basics of JavaScript and finished a long run of Frontend
+          Mentor challenges. When a build doesn't match the design, I go back to it. That habit is the
+          whole reason my GitHub looks the way it does.
+        </p>
+        <p>
+          I work full time outside tech and build in the hours around it. I'm looking for a junior
+          front-end role or freelance work where I can keep shipping real interfaces, and keep learning
+          from people who have done it longer than I have.
+        </p>
+      </div>
+
+      <div class="skills reveal">
+        <div class="skill-group">
+          <h3>Markup &amp; styling</h3>
+          <ul>
+            <li>HTML5, semantic structure</li>
+            <li>CSS3, custom properties</li>
+            <li>Flexbox &amp; Grid</li>
+            <li>Responsive, mobile-first layout</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>JavaScript</h3>
+          <ul>
+            <li>Fundamentals, functions, arrays</li>
+            <li>DOM, events, class toggling</li>
+            <li><code>fetch</code> and JSON data</li>
+            <li>Form validation</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>GitHub Pages</li>
+            <li>VS Code, Chrome DevTools</li>
+          </ul>
+        </div>
+        <div class="skill-group learning">
+          <h3>Currently learning</h3>
+          <ul>
+            <li>The rest of JavaScript</li>
+            <li>React, next</li>
+            <li>Writing for the keyboard, not just the mouse</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW I BUILD ============ -->
+  <section class="section" aria-labelledby="how-title">
+    <header class="section-head reveal">
+      <p class="kicker">03 — How I build</p>
+      <h2 id="how-title">Three habits, every project.</h2>
+    </header>
+    <div class="how">
+      <div class="how-item reveal">
+        <span class="index">i</span>
+        <h3>Match the design</h3>
+        <p>Compare against the reference at the same width, fix the gaps, repeat. Close isn't the same as done.</p>
+      </div>
+      <div class="how-item reveal">
+        <span class="index">ii</span>
+        <h3>Build for the small screen first</h3>
+        <p>Start at 375px, let the layout earn the desktop. Fewer overflows, less patching later.</p>
+      </div>
+      <div class="how-item reveal">
+        <span class="index">iii</span>
+        <h3>Leave the keyboard working</h3>
+        <p>Visible focus, real buttons, labels on every input, and colour that still passes contrast on dark.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="contact-inner reveal">
+      <p class="kicker">04 — Contact</p>
+      <h2 id="contact-title">Let's build something<br>worth <em>showing</em>.</h2>
+      <p class="section-note">Open to junior front-end roles and freelance work. Based in Egypt, working remotely. GitHub is the quickest way to reach me right now.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/Nader-Ramadan" target="_blank" rel="noreferrer noopener">Find me on GitHub</a>
+        <a class="btn btn-ghost" href="#work">See the work</a>
+      </div>
+      <div class="contact-mark" aria-hidden="true"><span class="monogram">NR</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <blockquote>
+    <p>Fortune favours the brave.</p>
+    <cite>Terence, <em>Phormio</em></cite>
+  </blockquote>
+  <div class="footer-meta">
+    <span>© <span id="year">2026</span> Nader Ramadan</span>
+    <span>Hand-built in plain HTML, CSS and JavaScript. No framework, no build step.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
