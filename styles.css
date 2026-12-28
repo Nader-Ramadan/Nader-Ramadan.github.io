@@ -621,6 +621,35 @@ main { position: relative; z-index: 2; }
 .more-list small { font-size: 13px; color: var(--muted); }
 
 /* ---------- about ---------- */
+.about { position: relative; }
+.about-portrait {
+  position: absolute;
+  top: clamp(-48px, -3vw, 0px);
+  bottom: 0;
+  right: calc(-1 * max(0px, (100vw - 1120px) / 2));
+  width: clamp(340px, 34vw, 480px);
+  background-image: url("about-portrait.jpg");
+  background-size: auto 100%;
+  background-position: 44% 0%;
+  background-repeat: no-repeat;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.22) 26%, rgba(0,0,0,0.72) 54%, #000 80%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.22) 26%, rgba(0,0,0,0.72) 54%, #000 80%);
+}
+.about-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 5%, rgba(0, 0, 0, 0) 16%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0) 46%, rgba(0, 0, 0, 0.55) 74%, #000 98%),
+    linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0) 55%);
+}
+.about > .section-head,
+.about > .about-grid { position: relative; z-index: 1; }
+
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -634,7 +663,9 @@ main { position: relative; z-index: 2; }
   padding: 18px 20px;
   border-radius: 16px;
   border: 1px solid var(--line);
-  background: rgba(218, 215, 210, 0.025);
+  background: rgba(6, 6, 7, 0.90);
+  -webkit-backdrop-filter: blur(10px) saturate(95%);
+  backdrop-filter: blur(10px) saturate(95%);
 }
 .skill-group h3 {
   font-family: var(--mono);
@@ -657,7 +688,10 @@ main { position: relative; z-index: 2; }
   background: var(--ember);
   box-shadow: 0 0 8px rgba(164, 159, 156, 0.8);
 }
-.skill-group.learning { border-color: rgba(154, 58, 66, 0.3); background: rgba(154, 58, 66, 0.06); }
+.skill-group.learning {
+  border-color: rgba(154, 58, 66, 0.3);
+  background: linear-gradient(rgba(154, 58, 66, 0.09), rgba(154, 58, 66, 0.09)), rgba(6, 6, 7, 0.90);
+}
 .skill-group.learning li::before { background: var(--ember); box-shadow: 0 0 8px rgba(186, 87, 101, 0.8); }
 
 /* ---------- how ---------- */
@@ -789,6 +823,23 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .cards { grid-template-columns: minmax(0, 1fr); }
   .how { grid-template-columns: minmax(0, 1fr); }
   .about-grid { grid-template-columns: minmax(0, 1fr); }
+  .about-portrait {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: clamp(250px, 62vw, 340px);
+    margin: calc(-1 * clamp(64px, 9vw, 120px)) calc(-1 * var(--pad)) 6px;
+    background-size: cover;
+    background-position: 56% 4%;
+    opacity: 0.9;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .about-portrait::after {
+    background:
+      linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0) 12%, rgba(0, 0, 0, 0) 54%, rgba(0, 0, 0, 0.5) 82%, #000 100%),
+      linear-gradient(to right, #000 0%, rgba(0, 0, 0, 0.35) 30%, rgba(0, 0, 0, 0) 52%);
+  }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer { flex-direction: column; align-items: flex-start; }
   .footer-meta { text-align: left; }
