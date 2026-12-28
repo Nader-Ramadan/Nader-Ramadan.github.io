@@ -6,13 +6,32 @@
 <title>Nader Ramadan — Front-end developer</title>
 <meta name="description" content="Front-end developer working in HTML, CSS and JavaScript. Frontend Mentor builds finished to the design, with live demos.">
 <meta name="theme-color" content="#000000">
-<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="256x256" href="favicon-256.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="theme-alpha-hero.jpg" media="(min-width: 981px)">
 <link rel="preload" as="image" href="theme-alpha-hero-tall.jpg" media="(max-width: 980px)">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+<svg class="eye-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="eye-mark" viewBox="0 0 256 256">
+    <circle cx="128" cy="118" r="96" fill="none" stroke="#dad7d2" stroke-width="4"/>
+    <path d="M68 118Q128 94 188 118Q128 142 68 118Z" fill="#dad7d2"/>
+    <ellipse cx="128" cy="118" rx="7" ry="11" fill="#000000"/>
+    <rect x="150" y="150" width="46" height="8" fill="#9a3a42"/>
+  </symbol>
+  <symbol id="eye-mark-small" viewBox="0 0 256 256">
+    <circle cx="128" cy="118" r="102" fill="none" stroke="#dad7d2" stroke-width="20"/>
+    <path d="M62 118Q128 74 194 118Q128 162 62 118Z" fill="#dad7d2"/>
+  </symbol>
+</svg>
 
 <!--
   Built by hand: plain HTML, CSS and JavaScript. No framework, no build step.
@@ -33,9 +52,14 @@
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="topbar">
-  <a class="brand" href="#top" aria-label="Home">
-    <span class="monogram" aria-hidden="true">NR</span>
-    <span class="brand-text">Nader Ramadan</span>
+  <a class="brand" href="#top" aria-label="Nader Ramadan, web developer, home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg class="eye" viewBox="0 0 256 256" focusable="false"><use href="#eye-mark-small"/></svg>
+    </span>
+    <span class="brand-text">
+      <span class="brand-name">Nader Ramadan</span>
+      <span class="brand-role">Web developer</span>
+    </span>
   </a>
   <nav class="nav" aria-label="Sections">
     <a href="#work">Work</a>
@@ -88,7 +112,9 @@
 <span class="ln">9</span>}</code></pre>
       </div>
       <div class="float-card">
-        <span class="monogram big">NR</span>
+        <span class="mark" aria-hidden="true">
+          <svg class="eye" viewBox="0 0 256 256" focusable="false"><use href="#eye-mark-small"/></svg>
+        </span>
         <div>
           <strong>Available for work</strong>
           <small>Junior front-end · freelance</small>
@@ -268,7 +294,9 @@
         <a class="btn btn-primary" href="https://github.com/Nader-Ramadan" target="_blank" rel="noreferrer noopener">Find me on GitHub</a>
         <a class="btn btn-ghost" href="#work">See the work</a>
       </div>
-      <div class="contact-mark" aria-hidden="true"><span class="monogram">NR</span></div>
+      <div class="contact-mark" aria-hidden="true">
+        <span class="mark"><svg class="eye" viewBox="0 0 256 256" focusable="false"><use href="#eye-mark"/></svg></span>
+      </div>
     </div>
   </section>
 </main>
@@ -279,7 +307,10 @@
     <cite>Terence, <em>Phormio</em></cite>
   </blockquote>
   <div class="footer-meta">
-    <span>© <span id="year">2026</span> Nader Ramadan</span>
+    <span class="footer-copy">
+      <span class="footer-eye" aria-hidden="true"><svg class="eye" viewBox="0 0 256 256" focusable="false"><use href="#eye-mark-small"/></svg></span>
+      <span>© <span id="year">2026</span> Nader Ramadan</span>
+    </span>
     <span>Hand-built in plain HTML, CSS and JavaScript. No framework, no build step.</span>
   </div>
 </footer>

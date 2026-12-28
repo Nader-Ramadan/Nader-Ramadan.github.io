@@ -207,23 +207,26 @@ code {
   font-size: 15px;
   letter-spacing: 0.01em;
 }
-.brand-text { color: var(--text); }
-
-.monogram {
-  display: grid;
-  place-items: center;
-  width: 36px; height: 36px;
-  border-radius: 11px;
-  font-family: var(--display);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--bone);
-  background: linear-gradient(150deg, #241f20, #0d0c0d 70%);
-  border: 1px solid rgba(154, 58, 66, 0.55);
-  box-shadow: 0 0 20px -6px rgba(154, 58, 66, 0.8), inset 0 0 12px rgba(154, 58, 66, 0.25);
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1;
+  color: var(--text);
 }
-.monogram.big { width: 48px; height: 48px; border-radius: 14px; font-size: 16px; }
+.brand-name { font-family: var(--display); font-size: 15px; letter-spacing: 0.01em; }
+.brand-role {
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- the mark: the Theme Alpha eye ---------- */
+.eye-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.eye { display: block; width: 100%; height: 100%; }
+.brand-mark { display: block; width: 36px; height: 36px; flex: 0 0 auto; }
+.mark { display: block; width: 48px; height: 48px; flex: 0 0 auto; }
 
 .nav { display: flex; gap: 26px; }
 .nav a {
@@ -703,11 +706,9 @@ main { position: relative; z-index: 2; }
   box-shadow: 0 0 80px -24px rgba(154, 58, 66, 0.9), inset 0 0 70px -30px rgba(154, 58, 66, 0.7);
   pointer-events: none;
 }
-.contact-mark .monogram {
-  width: 78px;
-  height: 78px;
-  border-radius: 24px;
-  font-size: 22px;
+.contact-mark .mark {
+  width: 96px;
+  height: 96px;
 }
 @media (max-width: 900px) { .contact-mark { display: none; } }
 .contact .section-note { margin-bottom: 28px; }
@@ -743,6 +744,8 @@ main { position: relative; z-index: 2; }
   color: var(--muted);
   text-align: right;
 }
+.footer-copy { display: inline-flex; align-items: center; gap: 9px; }
+.footer-eye { width: 18px; height: 18px; flex: 0 0 auto; opacity: 0.9; }
 
 /* ---------- focus ---------- */
 :focus-visible {
