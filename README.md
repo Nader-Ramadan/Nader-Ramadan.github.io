@@ -21,6 +21,7 @@ python3 -m http.server 8000
 
 ## Notes
 
+- The colours are Theme Alpha: black ground, warm bone light, and one blood-red accent (`--blood`, `--ember`), sampled from five reference images. There is no blue in the palette.
 - The glow, the grid and the grain are pure CSS, so the page has no images to load or break.
 - Motion respects `prefers-reduced-motion`; every interactive element has a visible focus ring; the layout is built mobile-first.
 - The work cards link to the live demos on GitHub Pages and to the repos behind them.
